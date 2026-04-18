@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>URBANDUAL</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="header">
+  <h1>URBANDUAL</h1>
+
+  <nav>
+    <a href="#" class="filtro activo" onclick="filtrar('todos', this)">Todo</a>
+    <a href="#" class="filtro" onclick="filtrar('hoodie', this)">Sudaderas</a>
+    <a href="#" class="filtro" onclick="filtrar('playera', this)">Playeras</a>
+    <a href="#" class="filtro" onclick="filtrar('pantalon', this)">Pantalones</a>
+  </nav>
+
+  <div class="actions">
+    <a href="login.html" id="user-btn">👤</a>
+    <a href="wishlist.html">❤️</a>
+    <a href="carrito.html" class="cart-icon">
+      🛒 <span id="cart-count">0</span>
+    </a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-overlay">
+    <h2>NUEVA COLECCIÓN</h2>
+    <p>Minimalismo urbano premium</p>
+  </div>
+</section>
+
+<section id="productos" class="productos"></section>
+  <div class="redes">
+
+    <a href="https://wa.me/5217291257596" target="_blank">
+      WhatsApp
+    </a>
+
+    <a href="https://www.instagram.com/crysianne_/" target="_blank">
+      Instagram
+    </a>
+
+    <a href="https://www.facebook.com/crys.miranda.859268" target="_blank">
+      Facebook
+    </a>
+
+  </div>
+<script src="app.js"></script>
+</body>
+</html>

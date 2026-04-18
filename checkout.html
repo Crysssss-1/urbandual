@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Checkout</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="checkout-container">
+
+<div class="checkout-form">
+  <h2>Finalizar compra</h2>
+
+
+  <input id="nombre" placeholder="Nombre completo">
+  <input id="direccion" placeholder="Dirección">
+  <input id="ciudad" placeholder="Ciudad">
+  <input id="cp" placeholder="Código postal">
+
+<select id="pago" onchange="mostrarPago()">
+  <option value="">Selecciona método</option>
+  <option value="tarjeta">Tarjeta</option>
+  <option value="transferencia">Transferencia</option>
+  <option value="oxxo">Pago en OXXO</option>
+</select>
+
+<!-- TARJETA -->
+<div id="pago-tarjeta" class="pago-box oculto">
+  <input type="text" placeholder="Número de tarjeta">
+  <input type="text" placeholder="Nombre en la tarjeta">
+  <input type="text" placeholder="MM/AA">
+  <input type="text" placeholder="CVV">
+</div>
+
+<!-- TRANSFERENCIA -->
+<div id="pago-transferencia" class="pago-box oculto">
+  <p>Realiza tu transferencia a:</p>
+  <p><strong>CLABE:</strong> <span id="clabe"></span></p>
+  <p><strong>Referencia:</strong> <span id="ref"></span></p>
+</div>
+
+<!-- OXXO -->
+<div id="pago-oxxo" class="pago-box oculto">
+  <p>Paga en OXXO con esta referencia:</p>
+  <h3 id="oxxo-ref"></h3>
+</div>
+
+  <button class="btn-finalizar" onclick="finalizarCompra()">
+  Finalizar compra
+</button>
+  <p id="mensaje"></p>
+</div>
+
+
+<div class="checkout-resumen">
+  <h3>Resumen</h3>
+  <div id="checkout-items"></div>
+  <h2>Total: $<span id="checkout-total">0</span></h2>
+</div>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
